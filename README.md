@@ -1,3 +1,4 @@
+## This repository has moved to gc-components
 # `<gc-toggle-switch>`
 
 **English** · [Français](README.fr.md)
